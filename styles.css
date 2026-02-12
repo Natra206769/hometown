@@ -1,0 +1,96 @@
+body {
+  text-align: center;
+  background: #f1faee;
+  border-radius: 10px;
+}
+
+h2,
+h3 {
+  font-family: "Happy Monkey", system-ui;
+}
+
+.header {
+  background-image: url("images/city.jpg");
+  background-size: cover;
+  padding: 10px 0 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header:hover {
+  background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzZucTJlcnkzZm12bGc2eWhuZGI4aTA1NWwxYXM5M3Uyd2MxZHQ4bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/q34aUDUNhwdpKUR8Gy/200.webp");
+}
+
+#title {
+  background: #457b9d;
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: #f1faee;
+  margin-bottom: 0;
+}
+
+#intro {
+  width: 400px;
+  background: #1d3557;
+  color: #f1faee;
+}
+
+.body {
+  margin: 40px 0;
+}
+
+.categories {
+  display: flex;
+}
+
+.scene {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+#ocean:hover {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+#field:hover {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+#park:hover {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.footer {
+  display: flex;
+  background: linear-gradient(#457b9d, #a8dadc);
+  width: 500px;
+  margin: 0 auto 30px;
+}
+
+#avatar {
+  margin: 10px;
+  height: 200px;
+}
+
+#name {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 700;
+}
+
+#fb {
+  text-decoration: none;
+  color: #e63946;
+}
+
+#fb:hover {
+  text-decoration: underline;
+}
